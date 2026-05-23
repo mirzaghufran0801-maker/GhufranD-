@@ -1,0 +1,6 @@
+{
+  "name": "Widget Maker",
+  "description": "An AI-powered widget generator",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
